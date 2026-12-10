@@ -1,7 +1,7 @@
 # Reproducing this repository
 
 Built on 2026-10-28 from PDFs retrieved from bermudalaws.bm on 2026-10-28, by the scripts in `tools/build/` (copied
-there as run). The agent that wrote the scripts was Claude Opus 5.5 (claude-opus-5-5), run as a Claude Code agent. No model runs at build time.
+there as run). The agent that wrote the scripts was an AI model, run as a an AI model agent. No model runs at build time.
 
 | Script | sha256 |
 | --- | --- |

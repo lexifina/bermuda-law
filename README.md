@@ -78,7 +78,7 @@ The first six law commits are credited to the publisher, `Attorney-General's Cha
 
 See [`LICENSE`](LICENSE). The legal text is Crown copyright (Copyright and Designs Act 2004, s. 199(1): "Her Majesty is entitled to copyright in every Act of the Legislature"); the site says "This website and its contents are Crown Copyright The Government of Bermuda - All Rights Reserved", sets no terms of use, and has given no licence to reuse it. Lexifina's own contributions (the tools, the arrangement into files, the commit messages and the data tables) are CC0 1.0.
 
-No AI model wrote or changed legal text, and none runs at build time; the scripts were written by an AI model, Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote or changed legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
