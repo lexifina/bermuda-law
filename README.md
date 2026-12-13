@@ -63,7 +63,7 @@ The first six law commits are credited to the publisher, `Attorney-General's Cha
 
 ## What it does not show
 
-- **Earlier text.** Bermuda Laws Online keeps no earlier consolidations, so each history starts at the current one. The Annual Laws (Acts and statutory instruments as made, from 1993) are on the site but not used, and no amendment is replayed.
+- **Earlier text.** Bermuda Laws Online keeps no earlier consolidations, so each history starts at the current one. The Annual Laws (Acts and statutory instruments as made, from 1993) are used only for a few principal Acts with no consolidation here (from a third-party copy, see Sources), and no amendment is replayed.
 - **Case law.** Not here: Bermuda's judgments are kept apart from the legislation.
 - **Formatting.** Italics, bold and the PDF layout are lost; schedule tables are flattened to one line per printed row, so a cell that wraps can come after the next cell.
 - **The authoritative text.** The site says its consolidations "are provided for informational purposes only and do not yet have official sanction"; the authoritative text is the 1989 Revised Laws with replacement pages, the Annual Laws and the Gazette.
@@ -73,6 +73,7 @@ The first six law commits are credited to the publisher, `Attorney-General's Cha
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
 | [Bermuda Laws Online](https://www.bermudalaws.bm) (Attorney-General's Chambers) | Consolidated laws, as PDFs | no, only the current consolidation | Each PDF from its own address (`/Laws/Consolidated Law/<year>/<title>`); the history notes and "Amended by" lists name each amending law and the day it took effect |
+| [Hugging Face: endomorphosis/ipfs_bermuda_laws](https://huggingface.co/datasets/endomorphosis/ipfs_bermuda_laws) (third-party dataset) | Principal Acts as enacted, from Bermuda Laws Online's Annual Laws | no | Secondary copy of the annual-law PDFs' text layer (`Source-status:` trailer), used only for principal Acts the consolidations do not hold; each dated on the Operative Date the Act prints |
 
 ## Licence
 
